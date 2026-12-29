@@ -1,0 +1,10 @@
+{
+  "name": "Bastion Zero",
+  "short_name": "Bastion Zero",
+  "description": "3D third-person tactical shooter with permanent landscape controls.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#161412",
+  "theme_color": "#161412"
+}

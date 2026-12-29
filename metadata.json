@@ -1,0 +1,6 @@
+{
+  "name": "Bastion Zero",
+  "description": "A sharp 3D third-person tactical shooter set in a sun-drenched desert compound with cover mechanics, enemy health bars, and slow-motion last-bullet kill-cams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
